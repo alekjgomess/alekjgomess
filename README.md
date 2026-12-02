@@ -47,7 +47,7 @@ Atualmente, meu foco é desenvolver habilidades técnicas para atuar como **Anal
 
 Atualmente desenvolvo conhecimentos por meio de laboratórios e simulações de cenários de segurança.
 
-- **TryHackMe:** trilha SOC Level 1, com estudos de investigação, detecção e resposta a incidentes.
+- **TryHackMe:** trilha SOC Level 1, com estudos de investigação, detecção e resposta a incidentes. [Acessar meu perfil](https://tryhackme.com/p/nofity).
 - **SIEM:** utilização de Splunk e Elastic Stack para análise e correlação de eventos.
 - **Network Forensics:** investigação de tráfego de rede utilizando Wireshark, NetworkMiner e Brim.
 - **Windows Security:** estudos de logs, Sysmon, eventos do sistema operacional e Active Directory.
@@ -96,6 +96,10 @@ Atualmente desenvolvo conhecimentos por meio de laboratórios e simulações de 
 
 <a href="https://www.linkedin.com/in/alexandre-gomes-a53b13287/">
   <img src="https://img.shields.io/badge/LinkedIn-Conecte--se comigo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://tryhackme.com/p/nofity" target="_blank">
+  <img src="https://img.shields.io/badge/TryHackMe-Confira%20meu%20perfil-212C42?style=for-the-badge&logo=tryhackme&logoColor=white"/>
 </a>
 
 <br><br>
